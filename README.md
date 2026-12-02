@@ -42,7 +42,7 @@ A clean, responsive personal academic and technical portfolio website showcasing
 ## Project Structure
 
 ```text
-Hudson-v1.0.0/
+Kenesa_Bedasa_personal_website/
 ├── index.html                  # Main single-page portfolio layout
 ├── css/                        # Stylesheets and theme customizations
 ├── js/                         # Interactive scripts, navigation, and portfolio modals
